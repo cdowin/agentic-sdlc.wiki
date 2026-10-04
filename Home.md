@@ -1,1 +1,20 @@
-Welcome to the agentic-sdlc wiki!
+# agentic-sdlc
+
+A small, provider-neutral kit for teams that work with coding agents. It does 2 jobs:
+
+1. It says which agent and which model to use for which work: [AGENTS-AND-MODELS.md](https://github.com/cdowin/agentic-sdlc/blob/main/AGENTS-AND-MODELS.md).
+2. It ships hooks and CI checks that keep agents safe and repos lean.
+
+It tracks no work and reads no config file. Hooks read env vars; workflows read inputs.
+
+Start here:
+
+- [[Install for Claude Code]]
+- [[Install for Codex]]
+- [[Hooks reference]]
+- [[CI checks]]
+- [[FAQ]]
+- [[Migrating from 2.x to 3.0]]
+- [[Releasing]] (maintainers)
+
+Source and releases: https://github.com/cdowin/agentic-sdlc
