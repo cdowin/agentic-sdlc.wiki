@@ -5,6 +5,9 @@
 - [[Install for Codex]]
 - [[Hooks reference]]
 - [[CI checks]]
+- [[Workflow split]]
+- [[Workflow review-batch]]
+- [[Agent chief-of-staff]]
 - [[FAQ]]
 
 **Upgrading**

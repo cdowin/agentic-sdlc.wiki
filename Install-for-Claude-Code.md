@@ -15,4 +15,4 @@ Set an env var in `.claude/settings.json` under `"env"`.
 
 For Codex, see [[Install for Codex]]. For the CI checks, see [[CI checks]].
 
-Pinned version in this page: `v=v3.0.0` (the plugin installs the current release; the pin applies to the CI example and Codex paste).
+Pinned version in this page: `v=v4.0.0` (the plugin installs the current release; the pin applies to the CI example and Codex paste).

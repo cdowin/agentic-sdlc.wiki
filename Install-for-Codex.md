@@ -7,7 +7,7 @@ Run this at the root of your repo. It adds the model-guide section to `AGENTS.md
 `.codex/hooks.json`, merge the entries by hand instead of the last command.
 
 ```sh
-u=https://raw.githubusercontent.com/cdowin/agentic-sdlc/v3.0.0
+u=https://raw.githubusercontent.com/cdowin/agentic-sdlc/v4.0.0
 mkdir -p .codex/agentic-sdlc
 for h in git-denylist commit-pathspec context-budget; do
   curl -fsSL "$u/plugin/hooks/$h.sh" -o ".codex/agentic-sdlc/$h.sh"; done

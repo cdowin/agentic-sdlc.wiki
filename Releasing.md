@@ -10,7 +10,7 @@ A version bump changes all of these. `tests/run.sh` checks that they agree:
 - `.claude-plugin/marketplace.json`
 - the `v<version>` pin in `plugin/skills/agents-and-models/SKILL.md`, `codex/AGENTS.md` and `README.md`
 
-The wiki pages [[Install for Codex]] and [[CI checks]] also carry a `v3.0.0` pin. Nothing tests them. After a bump, a local session updates them by hand.
+The wiki pages [[Install for Codex]] and [[CI checks]] also carry a `v4.0.0` pin. Nothing tests them. After a bump, a local session updates them by hand.
 
 ## Cut the Release
 

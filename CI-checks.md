@@ -1,6 +1,6 @@
 # CI checks
 
-3 checks, in 1 composite action: `cdowin/agentic-sdlc/checks@v3.1.0`. Use it as a step of a job
+3 checks, in 1 composite action: `cdowin/agentic-sdlc/checks@v4.0.0`. Use it as a step of a job
 you already have. GitHub bills each hosted job as 1 minute at least, so 3 jobs of 5 seconds cost 3
 minutes. 1 step costs nothing extra.
 
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0                          # test-budget diffs against the PR base
-      - uses: cdowin/agentic-sdlc/checks@v3.1.0
+      - uses: cdowin/agentic-sdlc/checks@v4.0.0
         with:
           checks: context-budget test-budget
       - run: make test                            # your build and tests
@@ -39,7 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: cdowin/agentic-sdlc/checks@v3.1.0
+      - uses: cdowin/agentic-sdlc/checks@v4.0.0
         with:
           checks: issue-link
 ```
