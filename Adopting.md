@@ -122,6 +122,9 @@ The numbers above show the shape of the report. Your repo gives its own.
 
 ## Questions
 
+- **Our GitHub Enterprise cannot reach github.com actions.** Copy `checks/checks.sh` into the repo
+  (for example `scripts/ci/checks.sh`, with the kit version in its header), point `CHECKS_SH` at it,
+  and run `make ratchet` in a CI job you already have.
 - **Our CI is not GitHub Actions.** Run `CHECKS=ratchet sh checks/checks.sh` as a step. It needs
   only `sh`, `git`, `awk`, `sed` and `grep`.
 - **A rule does not fit our stack.** Write the exception in `CONSTITUTION.md` with a reason. Ask
