@@ -1,6 +1,7 @@
 [[Home]]
 
 **Using the kit**
+- [[Adopting]]
 - [[Install for Claude Code]]
 - [[Install for Codex]]
 - [[Hooks reference]]
