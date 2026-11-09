@@ -19,6 +19,7 @@ Start here:
 - [[Agent chief-of-staff]]
 - [[FAQ]]
 - [[Migrating from 2.x to 3.0]]
+- [[Migrating-to-v5]]
 - [[Releasing]] (maintainers)
 
 Source and releases: https://github.com/cdowin/agentic-sdlc
