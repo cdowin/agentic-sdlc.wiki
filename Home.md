@@ -8,18 +8,21 @@ A small, provider-neutral kit for teams that work with coding agents. It does 3 
 
 It tracks no work and reads no config file. Hooks read env vars; workflows read inputs.
 
-Start here:
-
+**Guides** (`guides/`)
+- [[Adopting]]
 - [[Install for Claude Code]]
 - [[Install for Codex]]
+- [[FAQ]]
+- [[Migrating from 2.x to 3.0]]
+- [[Migrating-to-v5]]
+- [[Releasing]] (maintainers)
+
+**Reference** (`reference/`)
 - [[Hooks reference]]
 - [[CI checks]]
 - [[Workflow split]]
 - [[Workflow review-batch]]
 - [[Agent chief-of-staff]]
-- [[FAQ]]
-- [[Migrating from 2.x to 3.0]]
-- [[Migrating-to-v5]]
-- [[Releasing]] (maintainers)
+- [[Tools per role]]
 
 Source and releases: https://github.com/cdowin/agentic-sdlc
